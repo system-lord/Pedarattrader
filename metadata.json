@@ -1,0 +1,6 @@
+{
+  "name": "pedarat ai trader",
+  "description": "An advanced AI trading platform with real-time trading signals, backtesting engines, and encrypted local exchange key storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
